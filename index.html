@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+
+ 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+ 
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  
+  <style>
+
+
+
+    body {
+      background: rgb(23, 40, 58);
+      color: #f1eef4;
+      font-family: 'Poppins', sans-serif;
+    }
+
+   
+    header {
+      position: fixed;
+      top: 0;
+      width: 90%;
+      padding: 15px 30px;
+      background: rgba(43, 99, 40, 0.9);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+     box-shadow: 2px 5px 10px;
+     border-radius: 50px;
+     left: 50%;
+     transform: translateX(-50%);
+     z-index: 1000;
+    }
+
+    header h1 {
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: #cbc9c9;
+      margin-left: 50px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #d9470d;
+    }
+
+  
+    section {
+      min-height: 100vh;
+      padding: 120px 10%;
+      animation: fadeIn 1.2s ease;
+    }
+
+    h2 {
+      margin-bottom: 30px;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero h2 span {
+      color: #069feb;
+    }
+
+    .hero i {
+      font-size: 40px;
+      margin-top: 20px;
+      color: #c63509;
+      animation: bounce 1.5s infinite;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      transition: 0.3s;
+      box-shadow: 10px 5px 5px;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      background: #485b48;
+    }
+
+    .card i {
+      font-size: 70px;
+      color: #8c9aa0;
+      margin-bottom: 15px;
+    }
+
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    input,
+    textarea {
+      padding: 12px;
+      border: none;
+      border-radius: 20px;
+      outline: none;
+    }
+
+    button {
+      padding: 12px;
+      background: #38bdf8;
+      color: #000000;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+      display: block;
+      margin: 30px auto;
+      box-shadow: 15px 15px 10px;
+    }
+
+    button:hover {
+      background: #0ea5e9;
+    }
+   
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #a77cb57a;
+    }
+
+ .projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.project-card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.project-card h3 {
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
+
+.tech {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes bounce {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+
+  <header>
+    
+    <nav>
+      <a href="#home"><i class="fa-regular fa-house"></i>
+</a>
+      <a href="#about">À propos</a>
+       <a href="#projets">projet</a>
+      <a href="#skills">Compétences</a>
+      <a href="#contact">Contact</a>
+      <a href="#formulair">formulaire</a>
+      
+    </nav>
+  </header>
+
+
+  <section class="hero" id="home">
+    <h2>Bonjour,<br> je suis,Avotra <span>un étudiant à LTPRR</span></h2>
+    <p> • Passionné • Motivé</p>
+        <img src="5.jpg.jpg" alt="" style="border-radius: 70%; width: 150px;height: 150px;object-fit: cover;">
+    <i class="fas fa-angle-down"></i>
+  
+  </section>
+
+ 
+  <section id="about">
+    <h2>À propos de moi</h2>
+      <img src="3.jpg.jpg" alt="" style="width: 150px;height: 150px;border-radius: 50%;object-fit: cover;">
+    <p>
+       Je m’appelle Avotra,Je suis un étudiant en informatique électronique à LTPRR pour décrocher un diplome DTS,bac+2
+     .je suis étudiant passionné par le monde du numérique et de la technologie. Curieux, motivé et toujours désireux d’apprendre, je m’intéresse particulièrement au développement web et à la création de projets modernes et fonctionnels.
+Au cours de mon parcours, j’ai acquis des compétences en HTML, CSS et bases du JavaScript, ce qui me permet de concevoir des sites web simples, responsives et esthétiques. J’aime transformer des idées en réalisations concrètes et relever de nouveaux défis pour améliorer continuellement mes compétences.
+Sérieux et déterminé, je souhaite évoluer dans le domaine du développement et participer à des projets innovants qui ont un réel impact. Mon objectif est de progresser chaque jour et de devenir un professionnel compétent et créatif.
+</p>
+ </section>
+
+ <section id="projets">
+  <h2>Projets d’étude</h2>
+
+  <div class="projects">
+    <div class="project-card">
+      <img src="4.jpg.jpg" alt="Projet d'étude drone">
+
+      <h3>Étude et conception d’un drone FPV</h3>
+
+      <p>
+        Projet d’étude portant sur l’analyse et l’identification
+        des composants d’un drone FPV : Flight Controller,
+        ESC, moteurs, hélices, caméra FPV et système de transmission.
+      </p>
+
+      <p class="tech">
+        Électronique • Informatique • Systèmes embarqués
+      </p>
+
+     
+    </div>
+  </div>
+</section>
+
+
+ <section id="skills">
+    <h2>Compétences</h2>
+    <div class="skills">
+      <div class="card">
+         <i class="fab fa-html5"></i>
+  <h3>HTML</h3>
+  <small>Avancé</small>
+      </div>
+      <div class="card">
+        <i class="fab fa-css3-alt"></i>
+        <h3>CSS</h3>
+      </div>
+      <div class="card">
+        <i class="fab fa-js"></i>
+        <h3>JavaScript</h3>
+      </div>
+      
+    </div>
+  </section>
+
+  <section id="contact">
+    
+    <h2>Contact</h2>
+    
+<a href="https://www.facebook.com/avotra.niaina" target="_blank" class="social">
+  <i class="fa-brands fa-facebook"></i> Avotra Niaina
+</a><br>
+
+
+ 
+<a href="tel:+261382595248">
+  <i class="fa-solid fa-phone"></i> 0382595248
+</a><br>
+
+<a href="mailto:tsantafitia80@gmail.com">
+  <i class="fa-brands fa-google"></i> tsantafitia80@gmail.com
+</a>
+   
+   </section>
+ 
+   <section id="formulair">
+    
+     <h2>Formulaire de contact</h2>
+
+  <form action="https://formspree.io/f/xyzzabcd" method="POST">
+    <input type="text" name="nom" placeholder="Votre nom" required>
+
+    <input type="email" name="email" placeholder="Votre email" required>
+
+    <textarea name="message" rows="4" placeholder="Votre message" required></textarea>
+
+    <button type="submit">Envoyer</button>
+  </form>
+
+</section>
+  
+ 
+  
+  <footer>
+    <p>© 2026 -Avotra  | Étudiant en Développement Web</p>
+  </footer>
+
+</body>
+</html>
